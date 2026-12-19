@@ -1,0 +1,9 @@
+# Windows 缩略图缓存
+Thumbs.db
+Desktop.ini
+
+# 管理器保存 data.js 时自动生成的上一版备份，不需要进仓库
+data.js.bak
+
+# Adobe Audition 的峰值文件
+*.asd

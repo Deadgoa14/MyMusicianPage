@@ -23,7 +23,7 @@ window.SITE_DATA = {
       "hot": false
     },
     {
-      "title": "一起摇摆（改编）",
+      "title": "一起摇摆（Funk改编）",
       "year": "2026.5",
       "tag": "Funk",
       "filterTag": "Funk",
@@ -149,279 +149,85 @@ window.SITE_DATA = {
       "artist": "ヨルシカ",
       "album": "幻燈",
       "cover": "Image/Albums/ヨルシカ - 幻燈.jpg",
-      "src": [
-        {
-          "title": "ブレーメン(不莱梅)",
-          "src": "FavoriteSongs/ヨルシカ - ブレーメン.mp3"
-        },
-        {
-          "title": "又三郎",
-          "src": "FavoriteSongs/ヨルシカ - 又三郎.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=%E3%83%A8%E3%83%AB%E3%82%B7%E3%82%AB%20%E5%B9%BB%E7%87%88"
     },
     {
       "artist": "ヨルシカ",
       "album": "だから僕は音楽を辞めた",
       "cover": "Image/Albums/ヨルシカ - だから僕は音楽を辞めた.jpg",
-      "src": [
-        {
-          "title": "だから僕は音楽を辞めた",
-          "src": "FavoriteSongs/ヨルシカ - だから僕は音楽を辞めた.mp3"
-        },
-        {
-          "title": "パレード(游行)",
-          "src": "FavoriteSongs/ヨルシカ - パレード.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=%E3%83%A8%E3%83%AB%E3%82%B7%E3%82%AB%20%E3%81%A0%E3%81%8B%E3%82%89%E5%83%95%E3%81%AF%E9%9F%B3%E6%A5%BD%E3%82%92%E8%BE%9E%E3%82%81%E3%81%9F"
     },
     {
       "artist": "ヨルシカ",
       "album": "負け犬にアンコールはいらない",
       "cover": "Image/Albums/ヨルシカ - 負け犬にアンコールはいらない.jpg",
-      "src": [
-        {
-          "title": "ヒッチコック(希区柯克)",
-          "src": "FavoriteSongs/ヨルシカ - ヒッチコック.mp3"
-        },
-        {
-          "title": "爆弾魔",
-          "src": "FavoriteSongs/ヨルシカ - 爆弾魔.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=%E3%83%A8%E3%83%AB%E3%82%B7%E3%82%AB%20%E8%B2%A0%E3%81%91%E7%8A%AC%E3%81%AB%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%AB%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84"
     },
     {
       "artist": "n-buna",
       "album": "花と水飴、最終電車",
       "cover": "Image/Albums/n-buna - 花と水飴、最終電車.jpg",
-      "src": [
-        {
-          "title": "夜明けと蛍",
-          "src": "FavoriteSongs/n-buna,初音ミク - 夜明けと蛍.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=n-buna%20%E8%8A%B1%E3%81%A8%E6%B0%B4%E9%A3%B4%E3%80%81%E6%9C%80%E7%B5%82%E9%9B%BB%E8%BB%8A"
     },
     {
       "artist": "ずっと真夜中でいいのに。",
       "album": "潜潜話",
       "cover": "Image/Albums/ずっと真夜中でいいのに。 - 潜潜話.jpg",
-      "src": [
-        {
-          "title": "秒針を噛む",
-          "src": "FavoriteSongs/ずっと真夜中でいいのに。 - 秒針を噛む.mp3"
-        },
-        {
-          "title": "正義",
-          "src": "FavoriteSongs/ずっと真夜中でいいのに。 - 正義.mp3"
-        },
-        {
-          "title": "眩しいDNAだけ",
-          "src": "FavoriteSongs/ずっと真夜中でいいのに。 - 眩しいDNAだけ.mp3"
-        },
-        {
-          "title": "ハゼ馳せる果てるまで",
-          "src": "FavoriteSongs/ずっと真夜中でいいのに。 - ハゼ馳せる果てるまで.mp3"
-        },
-        {
-          "title": "Dear Mr 「F」",
-          "src": "FavoriteSongs/ずっと真夜中でいいのに。 - Dear Mr 「F」.mp3"
-        },
-        {
-          "title": "ヒューマノイド(Humanoid)",
-          "src": "FavoriteSongs/ずっと真夜中でいいのに。 - ヒューマノイド.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=%E3%81%9A%E3%81%A3%E3%81%A8%E7%9C%9F%E5%A4%9C%E4%B8%AD%E3%81%A7%E3%81%84%E3%81%84%E3%81%AE%E3%81%AB%E3%80%82%20%E6%BD%9C%E6%BD%9C%E8%A9%B1"
     },
     {
       "artist": "ずっと真夜中でいいのに。",
       "album": "ぐされ",
       "cover": "Image/Albums/ずっと真夜中でいいのに。 - ぐされ.jpg",
-      "src": [
-        {
-          "title": "MILABO",
-          "src": "FavoriteSongs/ずっと真夜中でいいのに。 - MILABO.mp3"
-        },
-        {
-          "title": "機械油",
-          "src": "FavoriteSongs/ずっと真夜中でいいのに。 - 機械油.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=%E3%81%9A%E3%81%A3%E3%81%A8%E7%9C%9F%E5%A4%9C%E4%B8%AD%E3%81%A7%E3%81%84%E3%81%84%E3%81%AE%E3%81%AB%E3%80%82%20%E3%81%90%E3%81%95%E3%82%8C"
     },
     {
       "artist": "鎖那",
       "album": "Hush a by little girl",
       "cover": "Image/Albums/鎖那 - Hush a by little girl.jpg",
-      "src": [
-        {
-          "title": "オオカミと少女",
-          "src": "FavoriteSongs/鎖那 - オオカミと少女.mp3"
-        },
-        {
-          "title": "彼女は旅に出る",
-          "src": "FavoriteSongs/鎖那 - 彼女は旅に出る.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=%E9%8E%96%E9%82%A3%20Hush%20a%20by%20little%20girl"
     },
     {
       "artist": "ラブリーサマーちゃん",
       "album": "LSC",
       "cover": "Image/Albums/ラブリーサマーちゃん - LSC.jpg",
-      "src": [
-        {
-          "title": "あなたは煙草　私はシャボン",
-          "src": "FavoriteSongs/ラブリーサマーちゃん - あなたは煙草　私はシャボン.mp3"
-        },
-        {
-          "title": "202 (New Mix)",
-          "src": "FavoriteSongs/ラブリーサマーちゃん,泉まくら - 202 (New Mix).mp3"
-        },
-        {
-          "title": "僕らなら",
-          "src": "FavoriteSongs/ラブリーサマーちゃん - 僕らなら.mp3"
-        },
-        {
-          "title": "月の光り方",
-          "src": "FavoriteSongs/ラブリーサマーちゃん - 月の光り方.mp3"
-        },
-        {
-          "title": "わたしのうた(我的歌)",
-          "src": "FavoriteSongs/ラブリーサマーちゃん - わたしのうた.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=%E3%83%A9%E3%83%96%E3%83%AA%E3%83%BC%E3%82%B5%E3%83%9E%E3%83%BC%E3%81%A1%E3%82%83%E3%82%93%20LSC"
     },
     {
       "artist": "Lamp",
       "album": "恋人へ",
       "cover": "Image/Albums/Lamp - 恋人へ.jpg",
-      "src": [
-        {
-          "title": "雨のメッセージ",
-          "src": "FavoriteSongs/Lamp - 雨のメッセージ.mp3"
-        },
-        {
-          "title": "恋人へ",
-          "src": "FavoriteSongs/Lamp - 恋人へ.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=Lamp%20%E6%81%8B%E4%BA%BA%E3%81%B8"
     },
     {
       "artist": "Lamp",
       "album": "木洩陽通りにて",
       "cover": "Image/Albums/Lamp - 木洩陽通りにて.jpg",
-      "src": [
-        {
-          "title": "夜風",
-          "src": "FavoriteSongs/Lamp - 夜風.mp3"
-        },
-        {
-          "title": "木洩陽の季節",
-          "src": "FavoriteSongs/Lamp - 木洩陽の季節.mp3"
-        },
-        {
-          "title": "今夜も君にテレフォンコール",
-          "src": "FavoriteSongs/Lamp - 今夜も君にテレフォンコール.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=Lamp%20%E6%9C%A8%E6%B4%A9%E9%99%BD%E9%80%9A%E3%82%8A%E3%81%AB%E3%81%A6"
     },
     {
       "artist": "Porter Robinson",
       "album": "Nurture",
       "cover": "Image/Albums/Porter Robinson - Nurture.jpg",
-      "src": [
-        {
-          "title": "dullscythe",
-          "src": "FavoriteSongs/Porter Robinson - dullscythe.mp3"
-        },
-        {
-          "title": "Something Comforting",
-          "src": "FavoriteSongs/Porter Robinson - Something Comforting.mp3"
-        },
-        {
-          "title": "Get Your Wish",
-          "src": "FavoriteSongs/Porter Robinson - Get Your Wish.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=Porter%20Robinson%20Nurture"
     },
     {
       "artist": "Porter Robinson",
       "album": "Worlds",
       "cover": "Image/Albums/Porter Robinson - Worlds.jpg",
-      "src": [
-        {
-          "title": "Flicker",
-          "src": "FavoriteSongs/Porter Robinson - Flicker.flac"
-        },
-        {
-          "title": "Sad Machine",
-          "src": "FavoriteSongs/Porter Robinson - Sad Machine.mp3"
-        },
-        {
-          "title": "Divinity",
-          "src": "FavoriteSongs/Porter Robinson,Amy Millan - Divinity.mp3"
-        },
-        {
-          "title": "Goodbye To A World",
-          "src": "FavoriteSongs/Porter Robinson - Goodbye To A World.mp3"
-        },
-        {
-          "title": "Fellow Feeling",
-          "src": "FavoriteSongs/Porter Robinson - Fellow Feeling.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=Porter%20Robinson%20Worlds"
     },
     {
       "artist": "Madeon",
       "album": "Adventure (Deluxe)",
       "cover": "Image/Albums/Madeon - Adventure (Deluxe).jpg",
-      "src": [
-        {
-          "title": "Isometric (Intro)",
-          "src": "FavoriteSongs/Madeon - Isometric (Intro).mp3"
-        },
-        {
-          "title": "Finale",
-          "src": "FavoriteSongs/Madeon - Finale.mp3"
-        },
-        {
-          "title": "Imperium",
-          "src": "FavoriteSongs/Madeon - Imperium.mp3"
-        },
-        {
-          "title": "Pixel Empire",
-          "src": "FavoriteSongs/Madeon - Pixel Empire.mp3"
-        },
-        {
-          "title": "Innocence",
-          "src": "FavoriteSongs/Madeon,Aquilo - Innocence.mp3"
-        },
-        {
-          "title": "Pay No Mind",
-          "src": "FavoriteSongs/Madeon,Passion Pit - Pay No Mind.mp3"
-        },
-        {
-          "title": "Home",
-          "src": "FavoriteSongs/Madeon - Home.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=Madeon%20Adventure%20%28Deluxe%29"
     },
     {
       "artist": "Daft Punk",
       "album": "Random Access Memory",
       "cover": "Image/Albums/Daft Punk - Random Access Memory.jpg",
-      "src": [
-        {
-          "title": "Instant Crush",
-          "src": "FavoriteSongs/Daft Punk,Julian Casablancas - Instant Crush.mp3"
-        },
-        {
-          "title": "Get Lucky",
-          "src": "FavoriteSongs/Daft Punk,Pharrell Williams,Nile Rodgers - Get Lucky.mp3"
-        },
-        {
-          "title": "Lose Yourself to Dance",
-          "src": "FavoriteSongs/Daft Punk,Pharrell Williams,Nile Rodgers - Lose Yourself to Dance.mp3"
-        }
-      ]
+      "link": "https://music.163.com/#/search/m/?s=Daft%20Punk%20Random%20Access%20Memory"
     }
   ],
   "filterTags": [
